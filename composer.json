@@ -3,6 +3,6 @@
   "type":"civicrm-ext",
   "description":"CiviCRM Extension to add in a menu holding recently viewed items",
   "require": {
-    "composer/installers": "^1.6"
+    "composer/installers": "^1.6 || ^2"
   }
 }
